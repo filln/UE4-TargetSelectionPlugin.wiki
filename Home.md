@@ -1,1 +1,1 @@
-Welcome to the TargetSelection wiki!
+Install. Setup. Description. (Russian)
