@@ -17,4 +17,5 @@
 
 Откройте вашего Character или Pawn, через меню "Add Component" добавьте "Target Selection":
 ![]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
+
 Вообще говоря, Target Selection может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
