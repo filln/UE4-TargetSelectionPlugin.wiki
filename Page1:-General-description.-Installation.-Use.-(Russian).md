@@ -46,7 +46,7 @@
 * **OnStateOfTargetSelection**
 * **OnSwitchActor**
 
-![Assign_dispatchers_of_component](https://user-images.githubusercontent.com/40821615/69812588-7d057b80-1201-11ea-90b6-1194b63ba2d6.jpg)
+![Assign_dispatchers_of_component](https://user-images.githubusercontent.com/40821615/69824466-e5ae2180-121c-11ea-8ccb-67b11e2467b6.jpg)
 
 Например, на включение или отключение режима можно задать реакцию вашего **Animation Blueprint** (переключение анимации).
 На переключение между акторами можно задать реакцию какого-нибудь менеджера, управляющего акторами. Либо поворачивать персонажа в сторону наблюдаемого актора.
