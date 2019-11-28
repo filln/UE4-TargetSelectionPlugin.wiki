@@ -58,4 +58,9 @@
 ![Add_interface](https://user-images.githubusercontent.com/40821615/69815521-88f43c00-1207-11ea-850b-df6c983d9845.jpg)
 ![Add_interfaces_events](https://user-images.githubusercontent.com/40821615/69815803-26e80680-1208-11ea-8160-674490d0e408.jpg)
 
+Информацию о работе наблюдения можно получить методами:
+* **GetObservedActor**
+* **GetIsWatchingNow**
+* **GetIsCustomArray**
+
 [Страница 2: Описание методов и переменных.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page2:-Description-of-methods-and-variables.-(Russian))
