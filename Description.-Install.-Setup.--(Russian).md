@@ -14,44 +14,48 @@
 ## Установка.
 При установке с Marketplace выберите версию Unreal Engine.
 
-При установке вручную перейдите на [Релизы](https://github.com/filln/UE4-TargetSelectionPlugin/releases), скачайте архив для вашей версии UE. Содержимое архива поместите в папку YourProject/Plugins. Если папка Plugins отсутствует, то создайте ее. Запустите редактор. 
+При установке вручную перейдите на [Релизы](https://github.com/filln/UE4-TargetSelectionPlugin/releases), скачайте архив для вашей версии UE. Содержимое архива поместите в папку **YourProject/Plugins**. Если папка **Plugins** отсутствует, то создайте ее. Запустите редактор. 
 
-Откройте вашего Character или Pawn, через меню "Add Component" добавьте "Target Selection":
+Откройте вашего Character или Pawn, через меню "**Add Component**" добавьте "**Target Selection**":
 ![]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
 
-Вообще говоря, Target Selection может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
+Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
 
 ## Использование.
 После добавления компонента необходимо задать клавиши ввода для включения и выключения режима наблюдения. Клавиша для включения режима наблюдения может запускать 3 метода:
-* WatchActors
-* WatchActors_OneFilter_Interface
-* WatchActors_CustomArray
+* **WatchActors**
+* **WatchActors_OneFilter_Interface**
+* **WatchActors_CustomArray**
 
 Можно задать сколь угодно много клавишей включения режимов наблюдений. Режимы наблюдений будут отличаться входными данными этих трех методов. После включения следующего режима предыдущий режим выключается и все данные о нем стираются.
 Клавиша для выключения наблюдения запускает метод:
-* OffWatchingActors
+* **OffWatchingActors**
 
 ![Key_input_methods](https://user-images.githubusercontent.com/40821615/69810312-a374e800-11fc-11ea-9fe0-69fb64893dd9.jpg)
 
 Если хотите, чтобы режим наблюдения реагировал на коллизию (добавлял или удалял акторы из наблюдения), то задайте 
 методы на реакцию коллизии:
-* LoseAndSwitchActors
-* FindActors
+* **LoseAndSwitchActors**
+* **FindActors**
 
 ![Assign_overlap](https://user-images.githubusercontent.com/40821615/69811700-b3da9200-11ff-11ea-97ec-3364d9cf8d89.jpg)
 
 ![Collision_methods](https://user-images.githubusercontent.com/40821615/69810984-29ddf980-11fe-11ea-9eb5-a0ec847d7039.jpg)
 
 Если хотите задать реакцию на включение, выключение режима наблюдения или переключение на другого актора, то поручите это диспатчерам:
-* OnStateOfTargetSelection
-* OnSwitchActor
+* **OnStateOfTargetSelection**
+* **OnSwitchActor**
 
 ![Assign_dispatchers_of_component](https://user-images.githubusercontent.com/40821615/69812588-7d057b80-1201-11ea-90b6-1194b63ba2d6.jpg)
 
-Например, на включение или отключение режима можно задать реакцию вашего Animation Blueprint (переключение анимации).
+Например, на включение или отключение режима можно задать реакцию вашего **Animation Blueprint** (переключение анимации).
 На переключение между акторами можно задать реакцию какого-нибудь менеджера, управляющего акторами. Либо поворачивать персонажа в сторону наблюдаемого актора.
 
+У плагина есть интерфейс **TargetSelectionInterface** , который можно имплементировать в наблюдаемые акторы. Интерфейс можно использовать как фильтр в методах **WatchActors** и **WatchActors_OneFilter_Interface**. Можно определить методы интерфейса, которые будут выполняться при включении или выключении наблюдения вашего актора с интерфейсом:
+* **IsObserved**
+* **IsNotObserved**
 
-
+![Add_interface](https://user-images.githubusercontent.com/40821615/69815521-88f43c00-1207-11ea-850b-df6c983d9845.jpg)
+![Add_interfaces_events](https://user-images.githubusercontent.com/40821615/69815803-26e80680-1208-11ea-8160-674490d0e408.jpg)
 ## Описание методов и переменных.
 
