@@ -26,10 +26,27 @@
 * WatchActors
 * WatchActors_OneFilter_Interface
 * WatchActors_CustomArray
+
 Можно задать сколь угодно много клавишей включения режимов наблюдений. Режимы наблюдений будут отличаться входными данными этих трех методов. После включения следующего режима предыдущий режим выключается и все данные о нем стираются.
 Клавиша для выключения наблюдения запускает метод:
 * OffWatchingActors
 
-Далее создайте Event Begin Overlap 
+![Key_input_methods](https://user-images.githubusercontent.com/40821615/69810312-a374e800-11fc-11ea-9fe0-69fb64893dd9.jpg)
+
+Если хотите, чтобы режим наблюдения реагировал на коллизию (добавлял или удалял акторы из наблюдения), то задайте 
+методы на реакцию коллизии:
+* LoseAndSwitchActors
+* FindActors
+
+![Assign_overlap](https://user-images.githubusercontent.com/40821615/69811700-b3da9200-11ff-11ea-97ec-3364d9cf8d89.jpg)
+
+![Collision_methods](https://user-images.githubusercontent.com/40821615/69810984-29ddf980-11fe-11ea-9eb5-a0ec847d7039.jpg)
+
+Если хотите задать реакцию на включение, выключение режима наблюдения или переключение на другого актора, то поручите это диспатчерам:
+* OnStateOfTargetSelection
+* OnSwitchActor
+
+![Assign_dispatchers_of_component](https://user-images.githubusercontent.com/40821615/69812588-7d057b80-1201-11ea-90b6-1194b63ba2d6.jpg)
+
 ## Описание методов и переменных.
 
