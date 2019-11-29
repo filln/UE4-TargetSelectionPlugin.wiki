@@ -17,6 +17,7 @@
 При установке вручную перейдите на [Релизы](https://github.com/filln/UE4-TargetSelectionPlugin/releases), скачайте архив для вашей версии UE. Содержимое архива поместите в папку **YourProject/Plugins**. Если папка **Plugins** отсутствует, то создайте ее. Запустите редактор. 
 
 Откройте вашего Character или Pawn, через меню "**Add Component**" добавьте "**Target Selection**":
+
 ![]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
 
 Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
