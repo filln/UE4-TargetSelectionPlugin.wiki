@@ -78,8 +78,12 @@ ObservedActorNow - Актор, который стал наблюдаться.
 
 * **GetIsCustomArray**
 
-Получить текущее состояние - используется внешний массив?
+Получить текущее состояние - используется ли внешний массив?
 
 ## Переменные
 
 ![Components_details](https://user-images.githubusercontent.com/40821615/69828135-a3d8a780-122b-11ea-958f-e97ea9ed1a41.jpg)
+
+**bool IsSortArrayOfActors_AtAll**
+
+
