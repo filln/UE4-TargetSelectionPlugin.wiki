@@ -178,6 +178,8 @@ ObservedActorNow - Актор, который стал наблюдаться.
 
 ## Переменные
 
+Переменные, расположенные на панели Details.
+
 ![variables](https://user-images.githubusercontent.com/40821615/69904783-dfa27700-13bb-11ea-9d38-d2677e0c5947.jpg)
 
 * **bool IsSortArrayOfActors_WhenBegin**
