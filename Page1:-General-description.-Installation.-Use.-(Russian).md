@@ -41,7 +41,7 @@
 
 ![Assign_overlap](https://user-images.githubusercontent.com/40821615/69811700-b3da9200-11ff-11ea-97ec-3364d9cf8d89.jpg)
 
-![Collision_methods](https://user-images.githubusercontent.com/40821615/69810984-29ddf980-11fe-11ea-9eb5-a0ec847d7039.jpg)
+![Collision_methods](https://user-images.githubusercontent.com/40821615/69903041-8cbdc500-13a5-11ea-8c71-43cca80ef122.jpg)
 
 Если хотите задать реакцию на включение, выключение режима наблюдения или переключение на другого актора, то поручите это диспатчерам:
 * **OnStateOfTargetSelection**
