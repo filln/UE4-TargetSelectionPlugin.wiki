@@ -2,6 +2,8 @@
 # Описание методов и переменных.
 ## Методы.
 
+![watch_actors](https://user-images.githubusercontent.com/40821615/69904408-2f327400-13b7-11ea-86ae-485584da70b1.jpg)
+
 * **WatchActors**
 
 Наблюдать новых акторов. Должна срабатывать при нажатии на клавишу наблюдения.
@@ -14,6 +16,8 @@ InterfaceFilter - Ссылка на класс интерфейса, котор�
 
 IputKey - Клавиша, нажимаемая при включении наблюдения. Позволяет устанавливать наблюдение за разными акторами по нажатию разных клавиш.
 
+![watch_actors_interface](https://user-images.githubusercontent.com/40821615/69904410-2f327400-13b7-11ea-8a33-05cbe28e98ba.jpg)
+
 * **WatchActors_OneFilter_Interface**
 
 Наблюдать новых акторов. Версия с одним фильтром по интерфейсу.
@@ -24,6 +28,8 @@ InterfaceFilter - Ссылка на класс интерфейса, котор�
 
 IputKey - Клавиша, нажимаемая при включении наблюдения. Позволяет устанавливать наблюдение за разными акторами по нажатию разных клавиш.
 
+![watch_actors_custom](https://user-images.githubusercontent.com/40821615/69904409-2f327400-13b7-11ea-964e-6121a5a8bd49.jpg)
+
 * **WatchActors_CustomArray**
 
 Наблюдать новых акторов. Версия с внешним массивом. Компонент работает с копией входного массива.
@@ -32,21 +38,43 @@ CustomArray - внешний массив. Массив проверяется �
 
 IputKey - Клавиша, нажимаемая при включении наблюдения. Позволяет устанавливать наблюдение за разными акторами по нажатию разных клавиш.
 
+![off_watching](https://user-images.githubusercontent.com/40821615/69904404-2e99dd80-13b7-11ea-9c11-abd2cea889b7.jpg)
+
 * **OffWatchingActors**
 
 Выключить наблюдение. Должен срабатывать при нажатии на клавишу отключения наблюдения.
 
-* **LoseAndSwitchActors**
+![remove_and_switch](https://user-images.githubusercontent.com/40821615/69904405-2e99dd80-13b7-11ea-9d2b-8e6e277b72cf.jpg)
+
+* **RemoveAndSwitchActors**
 
 Удалить наблюдаемого актора из массива и переключиться на следующего. Должна срабатывать при выходе наблюдаемого актора из коллизии компонента.
 
-LosedActor - Актор, который покинул коллизию и будет удален.
+RemovingActor - Актор, который покинул коллизию и будет удален.
 
-* **FindActors**
+![add_actor](https://user-images.githubusercontent.com/40821615/69904394-2cd01a00-13b7-11ea-856d-a825ca753e5e.jpg)
+
+* **AddActor**
 
 Добавить актор в массив. Должна срабатывать при входе актора в коллизию компонента.
 
-FindedActor - Актор, который пришел в коллизию.
+NewActor - Актор, который пришел в коллизию.
+
+![set_by_pointer](https://user-images.githubusercontent.com/40821615/69904407-2e99dd80-13b7-11ea-98fc-cff24b66e865.jpg)
+
+* **SetObservedActorByPointer**
+Задать наблюдаемого актора по указателю. Актор должен быть в массиве ObservedActorsArr. Если его там нет, то сначала добавьте его методом AddActor.
+
+NewObservedActor - Актор, который будет наблюдаемым. Проверяется методом на валидность и присутствие в массиве.
+
+![set_by_index](https://user-images.githubusercontent.com/40821615/69904406-2e99dd80-13b7-11ea-973c-9fe2e33ade14.jpg)
+
+* **SetObservedActorByIndex**
+Задать наблюдаемого актора по индексу в массиве ObservedActorsArr.
+
+IndexOfNewObservedActor - индекс актора, который будет наблюдаемым. Проверяется методом на валидность.
+
+![dispatcher_on_state](https://user-images.githubusercontent.com/40821615/69904396-2cd01a00-13b7-11ea-9252-46957892d503.jpg)
 
 * **OnStateOfTargetSelection**
 
@@ -54,27 +82,59 @@ FindedActor - Актор, который пришел в коллизию.
 
 IsEnableTargetSelection - Возвращает состояние наблюдения: True - Включено, False - Выключено.
 
+![dispatcher_on_switch](https://user-images.githubusercontent.com/40821615/69904397-2d68b080-13b7-11ea-97d6-0303c44f37cc.jpg)
+
 * **OnSwitchActor**
 
 Диспатчер, вызываемый при переключении на другого наблюдаемого актора.
 
 ObservedActorNow - Актор, который стал наблюдаться.
 
+
+
 * **IsObserved**
 
 Метод интерфейса **TargetSelectionInterface**. Должен вызываться из актора, когда он стал наблюдаться.
+
+
 
 * **IsNotObserved**
 
 Метод интерфейса **TargetSelectionInterface**. Должен вызываться из актора, когда он перестал наблюдаться.
 
+### Геттеры.
+
+![get_observed_actor](https://user-images.githubusercontent.com/40821615/69904402-2e014700-13b7-11ea-9c5c-ea4a00a858df.jpg)
+
 * **GetObservedActor**
 
 Получить указатель на наблюдаемого актора.
 
+![get_observed_actors_arr](https://user-images.githubusercontent.com/40821615/69904403-2e014700-13b7-11ea-8dc9-3a78e17fde16.jpg)
+
+* **GetObservedActorsArr**
+
+Получить массив акторов для наблюдения.
+
+![get_collision](https://user-images.githubusercontent.com/40821615/69904398-2d68b080-13b7-11ea-8a71-38f1070a7225.jpg)
+
+* **GetTargetSelectionCollision**
+
+Получить указатель на коллизию.
+
+![get_index](https://user-images.githubusercontent.com/40821615/69904399-2d68b080-13b7-11ea-98fe-b35924469ae2.jpg)
+
+* **GetIndexOfCurrentObservedActor**
+
+Получить индекс наблюдаемого актора в массиве.
+
+![get_is_watching](https://user-images.githubusercontent.com/40821615/69904401-2e014700-13b7-11ea-91ba-9d7922b4d5c7.jpg)
+
 * **GetIsWatchingNow**
 
 Получить текущее состояние - наблюдается ли сейчас?
+
+![get_is_custom](https://user-images.githubusercontent.com/40821615/69904400-2e014700-13b7-11ea-9277-41ba91e3aeee.jpg)
 
 * **GetIsCustomArray**
 
