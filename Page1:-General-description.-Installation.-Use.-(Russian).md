@@ -18,7 +18,7 @@
 
 Откройте вашего Character или Pawn, через меню "**Add Component**" добавьте "**Target Selection**":
 
-![]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
+![Add_Component]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
 
 Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
 
@@ -36,8 +36,10 @@
 
 Если хотите, чтобы режим наблюдения реагировал на коллизию (добавлял или удалял акторы из наблюдения), то задайте 
 методы на реакцию коллизии:
-* **LoseAndSwitchActors**
-* **FindActors**
+* **AddActor**
+* **RemoveAndSwitchActors**
+
+Данные методы можно использовать вне реакции коллизии, как обычные ноды.
 
 ![Assign_overlap](https://user-images.githubusercontent.com/40821615/69811700-b3da9200-11ff-11ea-97ec-3364d9cf8d89.jpg)
 
@@ -59,9 +61,12 @@
 ![Add_interface](https://user-images.githubusercontent.com/40821615/69815521-88f43c00-1207-11ea-850b-df6c983d9845.jpg)
 ![Add_interfaces_events](https://user-images.githubusercontent.com/40821615/69815803-26e80680-1208-11ea-8160-674490d0e408.jpg)
 
-Информацию о работе наблюдения можно получить методами:
+Информацию о работе наблюдения можно получить методами-геттерами:
 * **GetObservedActor**
 * **GetIsWatchingNow**
 * **GetIsCustomArray**
+* **GetObservedActorsArr**
+* **GetTargetSelectionCollision**
+* **GetIndexOfCurrentObservedActor**
 
 [Страница 2: Описание методов и переменных.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page2:-Description-of-methods-and-variables.-(Russian))
