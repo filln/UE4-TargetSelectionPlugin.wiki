@@ -64,7 +64,8 @@
 Плагин позволяет вручную устанавливать наблюдаемого актора методами:
 * **SetObservedActorByPointer**
 * **SetObserverActorByIndex**
-Актор должен быть в массиве **ObservedActorsArr**. Если его там нет, 
+
+При добавлении методом **SetObservedActorByPointer** Актор должен быть в массиве **ObservedActorsArr**. Если его там нет, добавьте его методом **AddActor**.
 
 Информацию о работе наблюдения можно получить методами-геттерами:
 * **GetObservedActor**
