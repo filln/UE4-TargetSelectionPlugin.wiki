@@ -180,5 +180,35 @@ ObservedActorNow - Актор, который стал наблюдаться.
 
 ![variables](https://user-images.githubusercontent.com/40821615/69904783-dfa27700-13bb-11ea-9d38-d2677e0c5947.jpg)
 
-**bool IsSortArrayOfActors_AtAll**
+* **bool IsSortArrayOfActors_WhenBegin**
+
+***
+
+* **bool IsSortArrayOfActors_WhenSwitch**
+
+***
+
+* **bool IsSortArrayOfActors_WhenRemove**
+
+***
+
+* **bool IsSortArrayOfActors_WhenAddNew**
+
+***
+
+* **bool IsSwitchToFirstActor_WhenRemoveObservedActor**
+
+***
+
+* **bool IsDebugMode**
+
+***
+
+* **bool IsShowCollision**
+
+***
+
+* **bool IsCheckAddingActorsForDuplicates**
+
+
 
