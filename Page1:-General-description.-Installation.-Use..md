@@ -13,7 +13,7 @@ Observation is also disabled if all observed actors are out of collision.
 ## Installation.
 When installing from Marketplace, select the Unreal Engine version.
 
-If installing manually, go to [Releases] (https://github.com/filln/UE4-TargetSelectionPlugin/releases), download the archive for your version of UE. Place the archive contents in the **YourProject/Plugins** folder. If the **Plugins** folder is missing, create it. Start the editor. 
+If installing manually, go to [Releases](https://github.com/filln/UE4-TargetSelectionPlugin/releases), download the archive for your version of UE. Place the archive contents in the **YourProject/Plugins** folder. If the **Plugins** folder is missing, create it. Start the editor. 
 
 Open your Character or Pawn, add "**Target Selection**" from the " **Add Component**" menu:
 
