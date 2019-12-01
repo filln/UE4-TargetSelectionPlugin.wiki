@@ -69,7 +69,7 @@ RemovingActor - The actor that left the collision and will be removed.
 ![add_actor](https://user-images.githubusercontent.com/40821615/69904394-2cd01a00-13b7-11ea-856d-a825ca753e5e.jpg)
 
 Add an actor to the array. Must be triggered when an actor enters a component collision.
-
+When using manually and without collision, make sure to set **bIsCheckAddingActorsForDuplicates** = true. Keep in mind that when adding an actor, the method uses the filter specified the last time you turned on the observation. The method does not work if observation is disabled.
 NewActor - Actor that came into collision.
 
 ***
