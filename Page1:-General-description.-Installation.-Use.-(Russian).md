@@ -23,6 +23,10 @@
 Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
 
 ## Использование.
+Смотрите готовый проект, в котором вы можете увидеть и попробовать в работе данный плагин:
+
+[UE422_TargetSelectionPluginProjectExample.zip](https://github.com/filln/UE4-TargetSelectionPlugin/releases/download/v1.0.1/UE422_TargetSelectionPluginProjectExample.zip)
+
 После добавления компонента необходимо задать клавиши ввода для включения и выключения режима наблюдения. Клавиша для включения режима наблюдения может запускать 3 метода:
 * **WatchActors**
 * **WatchActors_OneFilter_Interface**
