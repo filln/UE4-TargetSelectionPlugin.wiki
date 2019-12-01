@@ -23,7 +23,7 @@
 Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
 
 ## Использование.
-Смотрите готовый проект, в котором вы можете увидеть и попробовать в работе данный плагин:
+Смотрите готовый проект (50 Mb), в котором вы можете увидеть и попробовать в работе данный плагин:
 
 [UE422_TargetSelectionPluginProjectExample.zip](https://github.com/filln/UE4-TargetSelectionPlugin/releases/download/v1.0.1/UE422_TargetSelectionPluginProjectExample.zip)
 
