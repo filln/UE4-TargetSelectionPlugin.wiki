@@ -22,6 +22,10 @@ Open your Character or Pawn, add "**Target Selection**" from the " **Add Compone
 **Target Selection** can be added and used in any actor from which you can call component methods. This depends on your imagination. 
 
 ## Usage.
+See the finished project (50 Mb), where you can see and try this plugin:
+
+[UE422_TargetSelectionPluginProjectExample.zip](https://github.com/filln/UE4-TargetSelectionPlugin/releases/download/v1.0.1/UE422_TargetSelectionPluginProjectExample.zip)
+
 After adding a component it is necessary to specify the input keys to enable and disable the observation mode. The key to enable the observation mode can start 3 methods:
 * **WatchActors**
 * **WatchActors_OneFilter_Interface**
