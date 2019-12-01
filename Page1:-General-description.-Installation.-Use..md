@@ -1,73 +1,72 @@
-# Общее описание. Установка. Использование. 
-## Краткое описание.
-Плагин предназначен для переключения между заданными акторами в игре.
-Внутри плагина есть интерфейс и актор-компонент. В компоненте есть сферическая коллизия и диспатчеры.
-При первом нажатии на заданную клавишу в массив компонента добавляются акторы, которые находятся в коллизии, вызывается метод интерфейса для первого актора (наблюдается), диспатчер начала наблюдения и диспатчер переключения на текущего актора.
+## General description.
+The plugin is intended for switching between the specified actors in the game.
+Inside the plugin there is an interface TargetSelectionInterface and actor component TargetSelectionComponent. The component has a spherical collision and dispatchers.
+The first time you click on a given key, the actors that are in collision are added to the component array, the interface method for the first actor (observed), the monitoring start dispatcher and the switching manager for the current actor are called up.
 
- При последующих нажатиях на эту клавишу вызывается метод интерфейса для предыдущего актора (не наблюдается), для текущего актора (наблюдается) и диспатчер переключения на текущего актора. И так по циклу.
+ Subsequent clicks on this key call the interface method for the previous actor (not observed), for the current actor (observed) and the switching dispatcher for the current actor. And so on the cycle.
 
-Можно задать дополнительно другие клавиши на переключение между другими акторами, изменив параметры метода наблюдения.
+You can also set other keys to switch between other actors by changing the parameters of the observation method.
 
-Еще одна клавиша задается для отключения наблюдения, тогда вызываются соответствующие методы и диспатчеры.
-Наблюдение отключается также, если все наблюдаемые акторы выйдут за пределы коллизии.
+Another key is set to disable observation, then the corresponding methods and dispatchers are called up.
+Observation is also disabled if all observed actors are out of collision.
 
-## Установка.
-При установке с Marketplace выберите версию Unreal Engine.
+## Installation.
+When installing from Marketplace, select the Unreal Engine version.
 
-При установке вручную перейдите на [Релизы](https://github.com/filln/UE4-TargetSelectionPlugin/releases), скачайте архив для вашей версии UE. Содержимое архива поместите в папку **YourProject/Plugins**. Если папка **Plugins** отсутствует, то создайте ее. Запустите редактор. 
+If installing manually, go to [Releases] (https://github.com/filln/UE4-TargetSelectionPlugin/releases), download the archive for your version of UE. Place the archive contents in the **YourProject/Plugins** folder. If the **Plugins** folder is missing, create it. Start the editor. 
 
-Откройте вашего Character или Pawn, через меню "**Add Component**" добавьте "**Target Selection**":
+Open your Character or Pawn, add "**Target Selection**" from the " **Add Component**" menu:
 
 ![Add_Component]( https://user-images.githubusercontent.com/40821615/69597445-1290e780-1017-11ea-85ba-f5e7a8b0b012.jpg)
 
-Вообще говоря, **Target Selection** может быть добавлен и использован в любом акторе, из которого можно вызывать методы компонента. Это зависит от вашей фантазии. 
+**Target Selection** can be added and used in any actor from which you can call component methods. This depends on your imagination. 
 
-## Использование.
-После добавления компонента необходимо задать клавиши ввода для включения и выключения режима наблюдения. Клавиша для включения режима наблюдения может запускать 3 метода:
+## Usage.
+After adding a component it is necessary to specify the input keys to enable and disable the observation mode. The key to enable the observation mode can start 3 methods:
 * **WatchActors**
 * **WatchActors_OneFilter_Interface**
 * **WatchActors_CustomArray**
 
-Можно задать сколь угодно много клавишей включения режимов наблюдений. Режимы наблюдений будут отличаться входными данными этих трех методов. После включения следующего режима предыдущий режим выключается и все данные о нем стираются.
-Клавиша для выключения наблюдения запускает метод:
+You can set as many keys as you like to enable observation modes. Observation modes will differ in the input data of these three methods. When the next mode is switched on, the previous mode is switched off and all data about it is erased.
+The key to disable monitoring starts the method:
 * **OffWatchingActors**
 
 ![Key_input_methods](https://user-images.githubusercontent.com/40821615/69810312-a374e800-11fc-11ea-9fe0-69fb64893dd9.jpg)
 
-Если хотите, чтобы режим наблюдения реагировал на коллизию (добавлял или удалял акторы из наблюдения), то задайте 
-методы на реакцию коллизии:
+If you want the observation mode to respond to the collision (add or remove actors from the observation), set  
+methods to respond to the collision: 
 * **AddActor**
 * **RemoveAndSwitchActors**
 
-Данные методы можно использовать вне реакции коллизии, как обычные ноды.
+These methods can be used outside the collision reaction, as usual nodes.
 
 ![Assign_overlap](https://user-images.githubusercontent.com/40821615/69811700-b3da9200-11ff-11ea-97ec-3364d9cf8d89.jpg)
 
 ![Collision_methods](https://user-images.githubusercontent.com/40821615/69903041-8cbdc500-13a5-11ea-8c71-43cca80ef122.jpg)
 
-Если хотите задать реакцию на включение, выключение режима наблюдения или переключение на другого актора, то поручите это диспатчерам:
+If you want to set the response to switching on, switching off the monitoring mode or switching to another actor, have the dispatchers do it:
 * **OnStateOfTargetSelection**
 * **OnSwitchActor**
 
 ![Assign_dispatchers_of_component](https://user-images.githubusercontent.com/40821615/69824466-e5ae2180-121c-11ea-8ccb-67b11e2467b6.jpg)
 
-Например, на включение или отключение режима можно задать реакцию вашего **Animation Blueprint** (переключение анимации).
-На переключение между акторами можно задать реакцию какого-нибудь менеджера, управляющего акторами. Либо поворачивать персонажа в сторону наблюдаемого актора.
+For example, you can set the response of your **Animation Blueprint** (switching animation) to enable or disable the mode.
+To switch between actors, you can set the response of some actor manager. Or turn the character towards the actor you are watching.
 
-У плагина есть интерфейс **TargetSelectionInterface** , который можно имплементировать в наблюдаемые акторы. Интерфейс можно использовать как фильтр в методах **WatchActors** и **WatchActors_OneFilter_Interface**. Можно определить методы интерфейса, которые будут выполняться при включении или выключении наблюдения вашего актора с интерфейсом:
+The plugin has an interface **TargetSelectionInterface** , which can be implemented in the observed actors. The interface can be used as a filter in the **WatchActors** and **WatchActors_OneFilter_Interface** methods. You can define the interface methods that will be executed when you enable or disable the monitoring of your actor with the interface:
 * **IsObserved**
 * **IsNotObserved**
 
 ![Add_interface](https://user-images.githubusercontent.com/40821615/69815521-88f43c00-1207-11ea-850b-df6c983d9845.jpg)
 ![Add_interfaces_events](https://user-images.githubusercontent.com/40821615/69815803-26e80680-1208-11ea-8160-674490d0e408.jpg)
 
-Плагин позволяет вручную устанавливать наблюдаемого актора методами:
+The plugin allows you to manually set the observed actor by methods:
 * **SetObservedActorByPointer**
 * **SetObserverActorByIndex**
 
-При добавлении методом **SetObservedActorByPointer** Актор должен быть в массиве **ObservedActorsArr**. Если его там нет, добавьте его методом **AddActor**.
+When added using the **SetObservedActorByPointer** method the actor must be in the **ObservedActorsArr** array. If it is not there, add it using **AddActor**.
 
-Информацию о работе наблюдения можно получить методами-геттерами:
+Information about the observation can be obtained using the getters:
 * **GetObservedActor**
 * **GetIsWatchingNow**
 * **GetIsCustomArray**
@@ -75,4 +74,4 @@
 * **GetTargetSelectionCollision**
 * **GetIndexOfCurrentObservedActor**
 
-[Страница 2: Описание методов и переменных.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page2:-Description-of-methods-and-variables.-(Russian))
+[Page2: Description of methods and variables.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page2:-Description-of-methods-and-variables.)
