@@ -1,4 +1,4 @@
-[Страница 1: Общее описание. Установка. Использование.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page1:-General-description.-Installation.-Use.-(Russian))
+[Page1: General description. Installation. Use.](https://github.com/filln/UE4-TargetSelectionPlugin/wiki/Page1:-General-description.-Installation.-Use.)
 # Описание методов и переменных.
 ## Методы.
 
