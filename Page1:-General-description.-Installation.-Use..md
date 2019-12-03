@@ -1,7 +1,7 @@
 ## General description.
 The plugin is intended for switching between the specified actors in the game.
 Inside the plugin there is an interface TargetSelectionInterface and actor component TargetSelectionComponent. The component has a spherical collision and dispatchers.
-The first time you click on a given key, the actors that are in collision are added to the component array, the interface method for the first actor (observed), the monitoring start dispatcher and the switching manager for the current actor are called up.
+The first time you click on a given key, the actors that are in collision are added to the component array, the interface method for the first actor (observed), the monitoring start dispatcher and the switching manager for the current actor are called up. Actors in the array are sorted by qsort in order of distance from the component owner.
 
  Subsequent clicks on this key call the interface method for the previous actor (not observed), for the current actor (observed) and the switching dispatcher for the current actor. And so on the cycle.
 
