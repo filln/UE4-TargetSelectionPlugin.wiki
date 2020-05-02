@@ -208,7 +208,7 @@ Sort the actor array when adding an actor to the array?
 
 * **bool IsSwitchToFirstActor_WhenRemoveObservedActor**
 
-Do we switch to the first actor in the array if the currently observed actor has been removed? By default, True. If False, the component will switch to the previous actor.
+Do we switch to the first actor in the array if the currently observed actor has been removed? By default, True. If False, the component will switch to the next actor.
 ***
 
 * **bool IsDebugMode**
